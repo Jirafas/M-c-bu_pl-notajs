@@ -23,7 +23,7 @@ Programma būs sadalīta vairākos loģiskus .h un .cpp failos, izmantojot 4 kla
 Projekta sagatavošanas un plānošanas posmā kā mācību un konsultāciju palīglīdzeklis tika izmantots Google Gemini:
 1. projekta idejas strukturēšanai un OOP arhitektūras (klašu mantošanas) plānošanai;
 2. README.md dokumentācijas struktūras izveidei.
-3. Atsevišķu kodu fragmetācijam, piemēram, labošanai vai ģenerēšanai.
+3. Atsevišķu kodu fragmetācijam, piemēram, labošanai, skaidrojumam vai koda stila mainīšanai.
    
 # Idejas turpmākiem uzlabojumiem (pēc pamata versijas pabeigšanas)
 • Uzdevumu filtrēšana un kārtošana pēc priekšmeta vai izpildes termiņa.
